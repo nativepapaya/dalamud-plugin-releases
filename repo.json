@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "Author": "Party Prog",
+    "Name": "Party Prog",
+    "InternalName": "PartyProg",
+    "AssemblyVersion": "1.0.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "See a new party member’s reported raid progress in your chat.",
+    "Description": "Looks up new party members on Tomestone.gg and prints their reported progress in your local chat. Open /partyprog to configure your Tomestone API token.",
+    "Tags": [
+      "party",
+      "tomestone",
+      "raid"
+    ],
+    "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.0.0.zip",
+    "LastUpdate": 1795992960
+  }
+]
