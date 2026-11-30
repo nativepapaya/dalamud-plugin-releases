@@ -3,7 +3,7 @@
     "Author": "Party Prog",
     "Name": "Party Prog",
     "InternalName": "PartyProg",
-    "AssemblyVersion": "1.1.3.0",
+    "AssemblyVersion": "1.1.4.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "See a new party member’s reported raid progress in your chat.",
@@ -14,9 +14,9 @@
       "raid"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.3.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.3.zip",
-    "LastUpdate": 1796077746,
-    "Changelog": "Automatic mode detects the duty when you join another player's supported Party Finder listing and reports the group in your local chat."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.4.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.4.zip",
+    "LastUpdate": 1796078511,
+    "Changelog": "Party Prog follows Party Finder groups through delayed rosters and final-seat replacements. It recognizes additional named duties and can resume pending lookups after a short plugin reload when the party is verified."
   }
 ]
