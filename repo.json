@@ -3,7 +3,7 @@
     "Author": "Party Prog",
     "Name": "Party Prog",
     "InternalName": "PartyProg",
-    "AssemblyVersion": "1.1.5.0",
+    "AssemblyVersion": "1.1.6.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "See a new party member’s reported raid progress in your chat.",
@@ -14,9 +14,9 @@
       "raid"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.5.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.5.zip",
-    "LastUpdate": 1796227511,
-    "Changelog": "Fixed missed progress messages when leadership changes or Party Finder closes as a member joins. Use /partyprog status to see the detected duty and pending lookups."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.6.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.6.zip",
+    "LastUpdate": 1796245916,
+    "Changelog": "Fixed missed lookups when a solo host posts a named duty and the Party Finder window closes as the first member joins."
   }
 ]
