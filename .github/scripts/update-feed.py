@@ -49,7 +49,7 @@ def validate(archive, release, source, current):
     api = manifest['DalamudApiLevel']
     if not isinstance(api, int) or api < current['DalamudApiLevel']:
         raise ValueError('Invalid or older Dalamud API level')
-    return api
+    return manifest
 
 
 def main():
@@ -66,18 +66,21 @@ def main():
     upcoming = version(args.release)
     if upcoming < previous or (upcoming == previous and not args.check):
         raise ValueError('Refusing to downgrade or replace an existing release')
-    api = validate(args.archive, args.release, args.source, current)
+    manifest = validate(args.archive, args.release, args.source, current)
     if args.check:
         print(f'Validated Wrath Combo {args.release} from {args.source}')
         return
 
     filename = f'WrathCombo-{args.release}.zip'
     url = current['DownloadLinkInstall'].rsplit('/', 1)[0] + '/' + filename
-    upstream = '.'.join(map(str, (*upcoming[:3], upcoming[3] // 100)))
-    current.update(AssemblyVersion=args.release, DalamudApiLevel=api,
+    upstream = (*upcoming[:3], upcoming[3] // 100)
+    if upstream == (*previous[:3], previous[3] // 100):
+        changelog = manifest['Changelog']
+    else:
+        changelog = f"Updated to Wrath Combo {'.'.join(map(str, upstream))} with level 70, 80 and 90 openers."
+    current.update(AssemblyVersion=args.release, DalamudApiLevel=manifest['DalamudApiLevel'],
                    DownloadLinkInstall=url, DownloadLinkUpdate=url,
-                   LastUpdate=int(time.time()),
-                   Changelog=f'Updated to Wrath Combo {upstream} with level 70, 80 and 90 openers.')
+                   LastUpdate=int(time.time()), Changelog=changelog)
     with args.archive.open('rb') as src, open(filename, 'xb') as dst:
         shutil.copyfileobj(src, dst)
     FEED.write_text(json.dumps(plugins, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
