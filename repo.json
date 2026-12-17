@@ -23,7 +23,7 @@
     "Author": "Team Wrath; fork by nativepapaya",
     "Name": "Wrath Combo (Synced Openers)",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.2902",
+    "AssemblyVersion": "1.0.4.2903",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Adds openers for duties synced to level 70, 80, or 90.",
@@ -40,9 +40,9 @@
     ],
     "RepoUrl": "https://github.com/nativepapaya/WrathCombo",
     "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2902.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2902.zip",
-    "LastUpdate": 1797537608,
-    "Changelog": "Monk spends full Chakra earlier and uses Riddle of Wind during level 90 burst. Scholar now spends Aetherflow stacks before refilling them in either opener order."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2903.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2903.zip",
+    "LastUpdate": 1797539810,
+    "Changelog": "Fixes opener resource use and burst timing for SAM, RPR, MCH, DRG, DRK, AST, BRD, DNC and VPR. Long opener casts no longer time out mid-cast. BLU avoids Moon Flute without equipped burst attacks."
   }
 ]
