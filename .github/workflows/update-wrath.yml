@@ -1,0 +1,103 @@
+name: Update Wrath Combo in the Dalamud feed
+
+on:
+  schedule:
+    - cron: '47 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Rebuild and validate without changing the feed
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+concurrency:
+  group: publish-wrath
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'nativepapaya/dalamud-plugin-releases' && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 15
+    outputs:
+      newer: ${{ steps.version.outputs.newer }}
+      version: ${{ steps.version.outputs.version }}
+      source: ${{ steps.fork.outputs.commit }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - id: fork
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: nativepapaya/WrathCombo
+          ref: main
+          path: fork
+          persist-credentials: false
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with:
+          dotnet-version: 10.0.x
+      - id: version
+        name: Compare the fork version to the published feed
+        shell: pwsh
+        run: |
+          $feed = Get-Content -Raw repo.json | ConvertFrom-Json
+          $current = [version]($feed | Where-Object InternalName -eq WrathCombo).AssemblyVersion
+          $next = dotnet msbuild fork/WrathCombo/WrathCombo.csproj -nologo -getProperty:Version
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $next = [version]($next | Select-Object -Last 1)
+          if (!$current -or !$next -or $next -lt $current) { throw "Invalid update: $current -> $next" }
+          "newer=$($next -gt $current)" >> $env:GITHUB_OUTPUT
+          "version=$next" >> $env:GITHUB_OUTPUT
+          "Published: $current. Fork: $next." >> $env:GITHUB_STEP_SUMMARY
+      - if: steps.version.outputs.newer == 'true' || inputs.dry_run
+        name: Build and validate the versioned ZIP
+        shell: pwsh
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          SOURCE_SHA: ${{ steps.fork.outputs.commit }}
+        run: |
+          git -C fork submodule update --init --depth 1 --jobs 3
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Push-Location fork
+          ./.github/scripts/Build-Plugin.ps1 -ExpectedVersion $env:VERSION -InstallDalamud
+          Pop-Location
+          python .github/scripts/package.py fork candidate.zip
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python .github/scripts/update-feed.py candidate.zip $env:VERSION $env:SOURCE_SHA --check
+      - if: steps.version.outputs.newer == 'true' && !inputs.dry_run
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: wrath-plugin
+          path: candidate.zip
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    if: needs.build.outputs.newer == 'true' && !inputs.dry_run
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      # The write job reads the ZIP as data. It never builds or runs plugin code.
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: wrath-plugin
+          path: ${{ runner.temp }}/built
+      - name: Publish the ZIP and feed in a single fast-forward
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+          SOURCE_SHA: ${{ needs.build.outputs.source }}
+        run: |
+          python3 .github/scripts/update-feed.py "$RUNNER_TEMP/built/candidate.zip" "$VERSION" "$SOURCE_SHA"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- repo.json "WrathCombo-$VERSION.zip"
+          git commit -m "Release Wrath Combo (Synced Openers) $VERSION" -m "Source: https://github.com/nativepapaya/WrathCombo/tree/$SOURCE_SHA"
+          git push origin HEAD:refs/heads/main
