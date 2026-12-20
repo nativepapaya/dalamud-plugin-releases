@@ -3,7 +3,7 @@
     "Author": "Party Prog",
     "Name": "Party Prog",
     "InternalName": "PartyProg",
-    "AssemblyVersion": "1.1.8.0",
+    "AssemblyVersion": "1.1.9.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "See a new party member’s reported raid progress in your chat.",
@@ -14,10 +14,10 @@
       "raid"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.8.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.8.zip",
-    "LastUpdate": 1797208634,
-    "Changelog": "Auto can now report recruitment refills for the same Ultimate party before requeueing. You get one notice if the duty is unknown. Adds /partyprog refresh and /partyprog dmu and avoids duplicate lookups after zoning."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.9.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.9.zip",
+    "LastUpdate": 1797740503,
+    "Changelog": "Auto can now identify your leader’s Party Finder listing after a direct invite. If Auto is waiting, open the listing while your leader is recruiting. Pending lookups now survive the switch to a cross-world party."
   },
   {
     "Author": "Team Wrath; fork by nativepapaya",
