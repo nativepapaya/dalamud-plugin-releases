@@ -3,7 +3,7 @@
     "Author": "Party Prog",
     "Name": "Party Prog",
     "InternalName": "PartyProg",
-    "AssemblyVersion": "1.1.10.0",
+    "AssemblyVersion": "1.1.11.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "See a new party member’s reported raid progress in your chat.",
@@ -14,10 +14,10 @@
       "raid"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.10.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.10.zip",
-    "LastUpdate": 1797808074,
-    "Changelog": "Auto checks your existing cross-world party after an update and matches listings even when leader IDs are missing. If the duty is still unknown after eight seconds, eligible guests see active targets once, then fight-specific progress when the duty is confirmed."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.11.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.11.zip",
+    "LastUpdate": 1797826190,
+    "Changelog": "Auto now reports cross-world party members even when the game misidentifies the leader. Reloading no longer skips the current party when its ID arrives late. Use /partyprog status to see why a lookup is waiting."
   },
   {
     "Author": "Team Wrath; fork by nativepapaya",
