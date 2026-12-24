@@ -3,7 +3,7 @@
     "Author": "Party Prog",
     "Name": "Party Prog",
     "InternalName": "PartyProg",
-    "AssemblyVersion": "1.1.12.0",
+    "AssemblyVersion": "1.1.13.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "See a new party member’s reported raid progress in your chat.",
@@ -14,10 +14,10 @@
       "raid"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.12.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.12.zip",
-    "LastUpdate": 1798135182,
-    "Changelog": "Party Prog uses less memory when checking unchanged parties and reading Tomestone profiles. Party Finder chat is processed once per message, and repeated duty titles resolve faster. No settings changes are needed."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.13.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.13.zip",
+    "LastUpdate": 1798148506,
+    "Changelog": "Auto no longer repeats progress already shown in a preview when you select a duty. New clears, changed progress and fights missing from the preview still appear. Manual refresh still works."
   },
   {
     "Author": "Team Wrath; fork by nativepapaya",
