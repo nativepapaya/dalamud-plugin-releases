@@ -3,7 +3,7 @@
     "Author": "Party Prog",
     "Name": "Party Prog",
     "InternalName": "PartyProg",
-    "AssemblyVersion": "1.1.13.0",
+    "AssemblyVersion": "1.1.14.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "See a new party member’s reported raid progress in your chat.",
@@ -14,10 +14,10 @@
       "raid"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.13.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.13.zip",
-    "LastUpdate": 1798148506,
-    "Changelog": "Auto no longer repeats progress already shown in a preview when you select a duty. New clears, changed progress and fights missing from the preview still appear. Manual refresh still works."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.14.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/PartyProg-1.1.14.zip",
+    "LastUpdate": 1798149562,
+    "Changelog": "Auto now previews only active progression targets while the duty is unknown. Members without an active target stay quiet until the duty is confirmed. Confirmed clears and /partyprog all are unchanged."
   },
   {
     "Author": "Team Wrath; fork by nativepapaya",
