@@ -23,7 +23,7 @@
     "Author": "Team Wrath; fork by nativepapaya",
     "Name": "Wrath Combo (Synced Openers)",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.2915",
+    "AssemblyVersion": "1.0.4.2916",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Adds openers for duties synced to level 70, 80, or 90.",
@@ -40,9 +40,9 @@
     ],
     "RepoUrl": "https://github.com/nativepapaya/WrathCombo",
     "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2915.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2915.zip",
-    "LastUpdate": 1798161824,
-    "Changelog": "Black Mage now skips Transpose if Swiftcast or Triplecast would expire before Blizzard III. If an Ice transition fails, the single-target rotation restores MP before returning to Fire."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2916.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2916.zip",
+    "LastUpdate": 1798222381,
+    "Changelog": "Black Mage adjusts Thunder, Polyglot and Ice spells as enemies spread out, uses fillers more efficiently before Transpose, and can finish a Flare sequence on the single-target button when only one enemy is in range."
   }
 ]
