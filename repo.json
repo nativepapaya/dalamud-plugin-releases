@@ -23,7 +23,7 @@
     "Author": "Team Wrath; fork by nativepapaya",
     "Name": "Wrath Combo (Synced Openers)",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.2917",
+    "AssemblyVersion": "1.0.4.2918",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Adds openers for duties synced to level 70, 80, or 90.",
@@ -40,9 +40,9 @@
     ],
     "RepoUrl": "https://github.com/nativepapaya/WrathCombo",
     "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2917.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2917.zip",
-    "LastUpdate": 1798246738,
-    "Changelog": "Black Mage openers now skip Triplecast if your active stacks will last through the upcoming casts or you've already spent both charges. Manual Triplecast use no longer leaves the opener waiting for a charge."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2918.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2918.zip",
+    "LastUpdate": 1798305463,
+    "Changelog": "Black Mage openers now time the pre-pull Fire III using your current cast time instead of a fixed four seconds, including when you enter or leave Ley Lines during the countdown."
   }
 ]
