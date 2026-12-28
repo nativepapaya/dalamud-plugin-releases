@@ -23,7 +23,7 @@
     "Author": "Team Wrath; fork by nativepapaya",
     "Name": "Wrath Combo (Synced Openers)",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.2923",
+    "AssemblyVersion": "1.0.4.2924",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Adds openers for duties synced to level 70, 80, or 90.",
@@ -40,9 +40,9 @@
     ],
     "RepoUrl": "https://github.com/nativepapaya/WrathCombo",
     "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2923.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2923.zip",
-    "LastUpdate": 1798353140,
-    "Changelog": "Black Mage: when High Thunder is due after ice Paradox, single-target rotations can cast it before Transpose to keep a fresh Thunderhead for the next refresh. Opener timing and AoE are unchanged."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2924.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2924.zip",
+    "LastUpdate": 1798423928,
+    "Changelog": "Black Mage: against two enemies, both AoE modes use High Thunder on your selected target when High Thunder II would overwrite at least 12 seconds of your own High Thunder on the other enemy."
   }
 ]
