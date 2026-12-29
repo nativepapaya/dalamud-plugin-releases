@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.0.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage combos for single targets and groups.",
@@ -61,9 +61,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.0.zip",
-    "LastUpdate": 1798570213,
-    "Changelog": "Initial test build: manual Black Mage rotations, synced openers at 70, 80, 90 and 100, burst hold and optional timing diagnostics. Potions are off by default."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.1.zip",
+    "LastUpdate": 1798571501,
+    "Changelog": "Fixes missed Thunderhead and Firestarter procs. The Black Mage opener now uses High Thunder after Fire III, and regular single-target and area rotations recognize Thunderhead. No settings changes required."
   }
 ]
