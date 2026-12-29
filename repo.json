@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.7",
+    "AssemblyVersion": "0.1.0.8",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage combos for single targets and groups.",
@@ -61,9 +61,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.7.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.7.zip",
-    "LastUpdate": 1798585700,
-    "Changelog": "Moving no longer changes Black Mage recommendations or rearranges the opener. Manage movement yourself; manual instant casts are still recognized. A missing target no longer lets the combo button cast plain Blizzard. /aster stats now shows timing percentiles, pull spikes and cache hits. Local traces include build and event order for improved replay."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.8.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.8.zip",
+    "LastUpdate": 1798587610,
+    "Changelog": "The level 100 standard opener uses Swiftcast after High Thunder and saves Triplecast for ice. Fixed repeat Blizzard IV and Thunder suggestions while MP or damage-over-time updates are pending. Outside the opener, a capped Triplecast can cover both ice spells when Swiftcast is unavailable, respecting your charge reserve."
   }
 ]
