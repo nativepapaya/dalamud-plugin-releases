@@ -23,7 +23,7 @@
     "Author": "Team Wrath; fork by nativepapaya",
     "Name": "Wrath Combo (Synced Openers)",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "1.0.4.2924",
+    "AssemblyVersion": "1.0.4.2925",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Adds openers for duties synced to level 70, 80, or 90.",
@@ -40,9 +40,9 @@
     ],
     "RepoUrl": "https://github.com/nativepapaya/WrathCombo",
     "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2924.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2924.zip",
-    "LastUpdate": 1798423928,
-    "Changelog": "Black Mage: against two enemies, both AoE modes use High Thunder on your selected target when High Thunder II would overwrite at least 12 seconds of your own High Thunder on the other enemy."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2925.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/WrathCombo-1.0.4.2925.zip",
+    "LastUpdate": 1798526700,
+    "Changelog": "Black Mage: single-target rotations can use Xenoglossy before Despair to reach Manafont when High Thunder will be due and two Polyglot stacks are available. Timing adapts to spell speed and Ley Lines. Disable this under Advanced Mode > Manafont to keep more stacks for movement."
   }
 ]
