@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.22",
+    "AssemblyVersion": "0.1.0.23",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage, Monk and Dragoon combos.",
@@ -67,9 +67,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.22.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.22.zip",
-    "LastUpdate": 1798654184,
-    "Changelog": "Monk: prevent extra Dragon Kicks during delayed form updates. Native targeting now follows your form and Fury. The adaptive button keeps hitting nearby engaged packs instead of using Meditation when your selected enemy moves away."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.23.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.23.zip",
+    "LastUpdate": 1798656647,
+    "Changelog": "Dragoon: preserve combos through targeting and delayed updates, check line range and use optional Piercing Talon when a line cannot reach. Black Mage: keep your current phase when FFXIV acquires an enemy and prevent an unused Fire III preview from blocking targeting."
   }
 ]
