@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.12",
+    "AssemblyVersion": "0.1.0.13",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage combos for single targets and groups.",
@@ -61,9 +61,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.12.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.12.zip",
-    "LastUpdate": 1798600396,
-    "Changelog": "When switching from area to single target in Umbral Ice I, Black Mage can use Paradox and Swiftcast to avoid a long Blizzard III cast. Smoother hotbar updates, earlier capped Polyglot spends, and improved opener recovery after manual instants or downtime."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.13.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.13.zip",
+    "LastUpdate": 1798602475,
+    "Changelog": "Black Mage protects capped Polyglot during Manafont bridges and keeps delayed Ley Lines out of the opener's ice transition. Job-specific settings and traces support existing Black Mage profiles and recordings."
   }
 ]
