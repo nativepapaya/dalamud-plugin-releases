@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.17",
+    "AssemblyVersion": "0.1.0.18",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage, Monk and Dragoon combos.",
@@ -67,9 +67,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.17.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.17.zip",
-    "LastUpdate": 1798609266,
-    "Changelog": "Black Mage, Monk and Dragoon recordings now distinguish blocked presses, changed actions, queue rejections and missing effects. Manual queue replacements no longer inherit the original combo press."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.18.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.18.zip",
+    "LastUpdate": 1798610346,
+    "Changelog": "Dragoon and Lancer can opt into Piercing Talon outside melee range during single-target combat. The opener is unchanged. With no target and no active countdown, the single-target button now respects FFXIV’s own targeting settings."
   }
 ]
