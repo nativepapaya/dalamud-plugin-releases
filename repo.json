@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.20",
+    "AssemblyVersion": "0.1.0.21",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage, Monk and Dragoon combos.",
@@ -67,9 +67,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.20.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.20.zip",
-    "LastUpdate": 1798619774,
-    "Changelog": "Monk and Dragoon: the adaptive button now uses the opener and optional potion against one enemy. Both buttons support native targeting, optional True North and out-of-melee Meditation (Monk) or Piercing Talon (Dragoon). Traces add range, position and raid-buff evidence."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.21.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.21.zip",
+    "LastUpdate": 1798622126,
+    "Changelog": "Black Mage: Blizzard II and High Blizzard II now use the single-target rotation, opener and optional potion against one enemy, and area spells against groups. Blizzard still forces single target. Both buttons support native targeting. Optional Adaptive Foul switches to Xenoglossy at level 80+ for one enemy."
   }
 ]
