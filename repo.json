@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.19",
+    "AssemblyVersion": "0.1.0.20",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage, Monk and Dragoon combos.",
@@ -67,9 +67,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.19.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.19.zip",
-    "LastUpdate": 1798612460,
-    "Changelog": "Start one trace for actions, hotbar changes and performance. Stopping automatically saves it locally. Expanded /aster stats with per-frame costs, allocations and recording comparisons. Traces retain opening peaks for the last 64 pulls."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.20.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.20.zip",
+    "LastUpdate": 1798619774,
+    "Changelog": "Monk and Dragoon: the adaptive button now uses the opener and optional potion against one enemy. Both buttons support native targeting, optional True North and out-of-melee Meditation (Monk) or Piercing Talon (Dragoon). Traces add range, position and raid-buff evidence."
   }
 ]
