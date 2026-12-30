@@ -49,24 +49,27 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.14",
+    "AssemblyVersion": "0.1.0.15",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "Manual Black Mage and Monk combos for single targets and groups.",
-    "Description": "Disable other combo plugins. Use Blizzard and Blizzard II on Black Mage. On Pugilist or Monk, enable the job in /aster and use Bootshine and Arm of the Destroyer, including their upgrades. Each press requests at most one action on your selected target. Use /aster stats for timings.",
+    "Punchline": "Manual Black Mage, Monk and Dragoon combos.",
+    "Description": "Disable other combo plugins. Open /aster on each job to configure it. Use Blizzard and Blizzard II on Black Mage, Bootshine and Arm of the Destroyer on Pugilist or Monk, and True Thrust and Doom Spike on Lancer or Dragoon. Upgraded actions work too. One press, one action on your selected target.",
     "Tags": [
       "Black Mage",
       "BLM",
       "Monk",
       "MNK",
       "Pugilist",
+      "Dragoon",
+      "DRG",
+      "Lancer",
       "combo",
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.14.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.14.zip",
-    "LastUpdate": 1798604110,
-    "Changelog": "Adds opt-in Pugilist and Monk support, including level sync, Solar Lunar and Double Lunar openers and separate Monk traces. Switch jobs and open /aster to enable it."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.15.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.15.zip",
+    "LastUpdate": 1798605240,
+    "Changelog": "Adds opt-in Lancer and Dragoon support. Choose the standard or Piercing Talon opener, configure melee dives, and capture job-specific traces. Existing Monk and Black Mage profiles are preserved."
   }
 ]
