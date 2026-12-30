@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.10",
+    "AssemblyVersion": "0.1.0.11",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage combos for single targets and groups.",
@@ -61,9 +61,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.10.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.10.zip",
-    "LastUpdate": 1798592745,
-    "Changelog": "Fixed self-buffs getting stuck during raids, including missed Swiftcast in the opener and repeated Transpose after ice. Traces now distinguish actions blocked by Aster from requests rejected by the game."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.11.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.11.zip",
+    "LastUpdate": 1798595123,
+    "Changelog": "The level 100 Standard opener keeps Swiftcast first and uses Triplecast after Transpose even if Swiftcast recharges. Extra same-target Polyglot casts no longer cancel the opener. Fixed premature Transpose, repeated Blizzard III and brief icon changes. Countdown blocks early single-target presses."
   }
 ]
