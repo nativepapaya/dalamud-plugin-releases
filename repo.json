@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.27",
+    "AssemblyVersion": "0.1.0.28",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage, Monk and Dragoon combos.",
@@ -67,9 +67,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.27.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.27.zip",
-    "LastUpdate": 1798689707,
-    "Changelog": "Long recordings now save in linked parts. Enable automatic pull recording in /aster or use /aster trace auto on to save on wipes and clears. Manual recording still works. The offline analyzer can watch for new recordings, show live test coverage and flag changes against comparable earlier builds. Recording is off by default and files stay local."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.28.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.28.zip",
+    "LastUpdate": 1798691657,
+    "Changelog": "Check recording health as you play and review the last recorded pull with /aster summary. The new Recordings tab offers optional compression, protected baselines and automatic cleanup by age or size. Recording and cleanup are off by default. Reduced decision and frame overhead without changing rotation choices."
   }
 ]
