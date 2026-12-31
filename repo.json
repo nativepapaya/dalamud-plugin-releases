@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.37",
+    "AssemblyVersion": "0.1.0.38",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual Black Mage, Monk, Dragoon, Dancer, Machinist and Reaper combos.",
@@ -73,9 +73,9 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.37.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.37.zip",
-    "LastUpdate": 1798752741,
-    "Changelog": "Choose Automatic, Countdown or Off for each job’s opener in /aster. Your existing settings are preserved. Dancer, Machinist and Reaper default to Automatic. Off skips opener setup, not normal in-combat burst. Dancer still follows dances you start manually."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.38.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.38.zip",
+    "LastUpdate": 1798754929,
+    "Changelog": "Redesigned /aster with a resizable window, clearer job and opener controls, and separate Last pull, Recordings and Performance views. Burst and recording controls stay within reach as you scroll. Rotations and saved settings are unchanged."
   }
 ]
