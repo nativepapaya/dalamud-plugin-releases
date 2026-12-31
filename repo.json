@@ -49,11 +49,11 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.34",
+    "AssemblyVersion": "0.1.0.35",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "Manual Black Mage, Monk, Dragoon and Dancer combos.",
-    "Description": "Disable other combo plugins. Open /aster on each job to configure it. Use Blizzard and Blizzard II on Black Mage, Bootshine and Arm of the Destroyer on Pugilist or Monk, True Thrust and Doom Spike on Lancer or Dragoon, and Cascade and Windmill on Dancer. Upgraded actions work too. One press, one action on your selected target.",
+    "Punchline": "Manual Black Mage, Monk, Dragoon, Dancer and Machinist combos.",
+    "Description": "Disable other combo plugins. Open /aster on each job to configure it. Use Blizzard and Blizzard II on Black Mage, Bootshine and Arm of the Destroyer on Pugilist or Monk, True Thrust and Doom Spike on Lancer or Dragoon, Cascade and Windmill on Dancer, and Split Shot and Spread Shot on Machinist. Upgraded actions work too. One press, one action on your selected target.",
     "Tags": [
       "Black Mage",
       "BLM",
@@ -65,13 +65,15 @@
       "Lancer",
       "Dancer",
       "DNC",
+      "Machinist",
+      "MCH",
       "combo",
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.34.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.34.zip",
-    "LastUpdate": 1798741749,
-    "Changelog": "Adds an offline readiness report for all four jobs. Opt-in local recordings now distinguish level sync and recovery after a knockout. Saved examples can become regression tests after manual review. No rotation or button changes."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.35.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.35.zip",
+    "LastUpdate": 1798744589,
+    "Changelog": "Adds opt-in Machinist support. Enable Machinist in /aster, then use Split Shot for single target or Spread Shot for adaptive attacks. Press separately for each ability, shot or summon. Flamethrower, Detonator, Overdrive and utility stay manual."
   }
 ]
