@@ -49,11 +49,11 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.43",
+    "AssemblyVersion": "0.1.0.44",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "Manual combos for Black Mage, Monk, Dragoon, Dancer, Machinist, Reaper, Bard and Red Mage.",
-    "Description": "Disable other combo plugins. Open /aster on each job to configure it. Use Blizzard and Blizzard II on Black Mage, Bootshine and Arm of the Destroyer on Pugilist or Monk, True Thrust and Doom Spike on Lancer or Dragoon, Cascade and Windmill on Dancer, Split Shot and Spread Shot on Machinist, Slice and Spinning Scythe on Reaper, Heavy Shot and Quick Nock on Archer or Bard, or Jolt and Scatter on Red Mage. Upgraded actions work too. One press, one action on your selected target.",
+    "Punchline": "Manual combos for Black Mage, Monk, Dragoon, Dancer, Machinist, Reaper, Bard, Red Mage and Samurai.",
+    "Description": "Disable other combo plugins. Open /aster on each job to configure it. Use Blizzard and Blizzard II on Black Mage, Bootshine and Arm of the Destroyer on Pugilist or Monk, True Thrust and Doom Spike on Lancer or Dragoon, Cascade and Windmill on Dancer, Split Shot and Spread Shot on Machinist, Slice and Spinning Scythe on Reaper, Heavy Shot and Quick Nock on Archer or Bard, Jolt and Scatter on Red Mage, or Hakaze and Fuga on Samurai. Upgraded actions work too. One press, one action on your selected target.",
     "Tags": [
       "Black Mage",
       "BLM",
@@ -75,14 +75,16 @@
       "ARC",
       "Red Mage",
       "RDM",
+      "Samurai",
+      "SAM",
       "combo",
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.43.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.43.zip",
-    "LastUpdate": 1798777879,
-    "Changelog": "Monk and Pugilist recheck target and range before releasing queued strikes. A stale strike no longer follows a different enemy. Press again when back in reach. Reduced hotbar and recording overhead without changing rotation priorities or True North settings.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.44.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.44.zip",
+    "LastUpdate": 1798780377,
+    "Changelog": "Added Samurai. Enable it in /aster and use Hakaze or Gyofu for single target and Fuga or Fuko for adaptive attacks. Stand still for Iaijutsu and Ogi Namikiri. True North and ranged Enpi are optional. Movement skills and defensives stay manual.",
     "IconUrl": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-icon.png"
   }
 ]
