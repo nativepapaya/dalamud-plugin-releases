@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.46",
+    "AssemblyVersion": "0.1.0.47",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual combos for Black Mage, Monk, Dragoon, Dancer, Machinist, Reaper, Bard, Red Mage and Samurai.",
@@ -81,10 +81,10 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.46.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.46.zip",
-    "LastUpdate": 1798845127,
-    "Changelog": "Stabilized Samurai and Red Mage hotbar icons during redraws, casts and action confirmation. Samurai waits for delayed Meikyo Shisui stacks. Monk no longer assumes the next form after Perfect Balance. Queued combo buttons are protected from later preview changes.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.47.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.47.zip",
+    "LastUpdate": 1798847689,
+    "Changelog": "Red Mage keeps the next spell visible when movement prevents casting. Automatic Enchanted Reprise is reserved for combat. Instant actions still appear when available. Reduced icon changes as abilities come off cooldown.",
     "IconUrl": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-icon.png"
   }
 ]
