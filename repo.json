@@ -49,11 +49,11 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.40",
+    "AssemblyVersion": "0.1.0.41",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "Manual Black Mage, Monk, Dragoon, Dancer, Machinist and Reaper combos.",
-    "Description": "Disable other combo plugins. Open /aster on each job to configure it. Use Blizzard and Blizzard II on Black Mage, Bootshine and Arm of the Destroyer on Pugilist or Monk, True Thrust and Doom Spike on Lancer or Dragoon, Cascade and Windmill on Dancer, Split Shot and Spread Shot on Machinist, and Slice and Spinning Scythe on Reaper. Upgraded actions work too. One press, one action on your selected target.",
+    "Punchline": "Manual combos for Black Mage, Monk, Dragoon, Dancer, Machinist, Reaper and Bard.",
+    "Description": "Disable other combo plugins. Open /aster on each job to configure it. Use Blizzard and Blizzard II on Black Mage, Bootshine and Arm of the Destroyer on Pugilist or Monk, True Thrust and Doom Spike on Lancer or Dragoon, Cascade and Windmill on Dancer, Split Shot and Spread Shot on Machinist, Slice and Spinning Scythe on Reaper, or Heavy Shot and Quick Nock on Archer or Bard. Upgraded actions work too. One press, one action on your selected target.",
     "Tags": [
       "Black Mage",
       "BLM",
@@ -69,14 +69,18 @@
       "MCH",
       "Reaper",
       "RPR",
+      "Bard",
+      "BRD",
+      "Archer",
+      "ARC",
       "combo",
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.40.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.40.zip",
-    "LastUpdate": 1798758262,
-    "Changelog": "Added the Aster plugin icon. Japanese game clients now show Japanese job and action names in /aster. Opener help explains when Automatic follows a countdown and when a press can start the pull. No rotation or timing changes.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.41.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.41.zip",
+    "LastUpdate": 1798767831,
+    "Changelog": "Added Bard and Archer. Enable the shared profile in /aster. Use Heavy Shot or Burst Shot for single target, and Quick Nock or Ladonsbite for adaptive attacks. Hold Burst keeps songs running. Target changes, defensive skills, utility and medicine remain manual.",
     "IconUrl": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-icon.png"
   }
 ]
