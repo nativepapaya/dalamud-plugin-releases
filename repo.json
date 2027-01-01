@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.45",
+    "AssemblyVersion": "0.1.0.46",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual combos for Black Mage, Monk, Dragoon, Dancer, Machinist, Reaper, Bard, Red Mage and Samurai.",
@@ -81,10 +81,10 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.45.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.45.zip",
-    "LastUpdate": 1798835779,
-    "Changelog": "Improved hotbar icons for upgraded actions and opener detection for Samurai and Red Mage. Red Mage saves mana for burst or cap pressure. Start an enchanted combo manually with Riposte or Moulinet, then continue on either combo button. Improved burst pooling across several jobs.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.46.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.46.zip",
+    "LastUpdate": 1798845127,
+    "Changelog": "Stabilized Samurai and Red Mage hotbar icons during redraws, casts and action confirmation. Samurai waits for delayed Meikyo Shisui stacks. Monk no longer assumes the next form after Perfect Balance. Queued combo buttons are protected from later preview changes.",
     "IconUrl": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-icon.png"
   }
 ]
