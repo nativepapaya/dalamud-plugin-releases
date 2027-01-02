@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.51",
+    "AssemblyVersion": "0.1.0.52",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual combos for BLM, MNK, DRG, DNC, MCH, RPR, BRD, RDM, SAM and NIN.",
@@ -85,10 +85,10 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.51.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.51.zip",
-    "LastUpdate": 1798862738,
-    "Changelog": "Added opt-in Ninja and Rogue support. Enable it in /aster and use Spinning Edge or Death Blossom (Lv 38+). Press once per mudra sign and again for Ninjutsu, or keep mudra manual. Includes countdown openers, Hold Burst and recording analysis.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.52.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.52.zip",
+    "LastUpdate": 1798864546,
+    "Changelog": "Ninja: Death Blossom now prepares the Suiton opener against a lone target in ninjutsu range, even before you move into melee. Start pressing with about 5 seconds left on the countdown and press again at zero to release.",
     "IconUrl": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-icon.png"
   }
 ]
