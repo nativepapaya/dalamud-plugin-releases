@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.49",
+    "AssemblyVersion": "0.1.0.50",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual combos for Black Mage, Monk, Dragoon, Dancer, Machinist, Reaper, Bard, Red Mage and Samurai.",
@@ -81,10 +81,10 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.49.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.49.zip",
-    "LastUpdate": 1798852329,
-    "Changelog": "Expanded /aster stats with separate engine and recording timings. Offline reports now review hotbar stability, burst windows and performance changes between comparable builds. Added disruption and recovery checks for all nine jobs. No rotation changes.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.50.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.50.zip",
+    "LastUpdate": 1798856915,
+    "Changelog": "Red Mage avoids hardcasting expiring procs and better aligns finishers with Embolden. Paired hotbar previews share game-state reads. Recordings now distinguish native slot appearances from prepared icon textures.",
     "IconUrl": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-icon.png"
   }
 ]
