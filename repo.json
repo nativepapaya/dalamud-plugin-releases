@@ -49,7 +49,7 @@
     "Author": "nativepapaya",
     "Name": "Aster Combo",
     "InternalName": "AsterCombo",
-    "AssemblyVersion": "0.1.0.48",
+    "AssemblyVersion": "0.1.0.49",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Manual combos for Black Mage, Monk, Dragoon, Dancer, Machinist, Reaper, Bard, Red Mage and Samurai.",
@@ -81,10 +81,10 @@
       "PvE"
     ],
     "RepoUrl": "https://github.com/nativepapaya/dalamud-plugin-releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.48.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.48.zip",
-    "LastUpdate": 1798849846,
-    "Changelog": "Reduced repeated settings window work. /aster stats now separates action, panel and other costs. Use Clear & close to measure with the panel closed, then reopen /aster stats to review. No rotation changes.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.49.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-0.1.0.49.zip",
+    "LastUpdate": 1798852329,
+    "Changelog": "Expanded /aster stats with separate engine and recording timings. Offline reports now review hotbar stability, burst windows and performance changes between comparable builds. Added disruption and recovery checks for all nine jobs. No rotation changes.",
     "IconUrl": "https://raw.githubusercontent.com/nativepapaya/dalamud-plugin-releases/main/AsterCombo-icon.png"
   }
 ]
